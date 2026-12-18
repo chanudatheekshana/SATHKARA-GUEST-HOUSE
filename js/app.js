@@ -67,7 +67,7 @@ const ROOM_CATEGORIES = [
     gallery: ["images/room-triple-bath.webp", "images/room-triple-green.webp", "images/bathroom-hotwater.webp"],
     badge: "Popular with Small Families",
     description: "Spacious multi-bed room configuration equipped with 1 comfortable double bed and 1 single bed. Features a modern attached bathroom with frosted glass shower enclosure, air conditioning, ceiling/wall fan, and optional wall-mounted flat-screen TV.",
-    amenities: ["Air Conditioning & Fan", "Singer Hot Water Shower", "Frosted Glass Shower Enclosure", "Free High-Speed Wi-Fi", "Flat-Screen TV", "Luggage & Clothes Rack", "Free Parking"]
+    amenities: ["Air Conditioning & Fan", "Singer Hot Water Shower", "Frosted Glass Shower Enclosure", "Free High-Speed Wi-Fi", "Luggage & Clothes Rack", "Free Parking"]
   },
   {
     id: "family",
@@ -382,10 +382,10 @@ const GALLERY_DATA = [
   {
     id: "g9",
     src: "images/room-triple-green.webp",
-    title: "Spacious Triple Room with Flat-Screen TV",
+    title: "Spacious Triple Room",
     category: "rooms",
     categoryName: "Guest Rooms",
-    caption: "Vibrant accent walls, premium navy linen, flat-screen wall TV, air conditioning, and bedside tables."
+    caption: "Vibrant accent walls, premium navy linen, air conditioning, and bedside tables."
   },
   {
     id: "g10",
